@@ -3,6 +3,7 @@
 logon and:
 
 `sudo apt-get update`
+
 `sudo apt-get upgrade`
 
 # Installing the user-mode video driver
@@ -13,6 +14,7 @@ Execute:
 On File:
 
 `/etc/apt/sources.list`
+
 add:
 
 `deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/ wheezy main`
@@ -20,7 +22,9 @@ add:
 Execute:
 
 `sudo apt-get update`
+
 `sudo apt-get install uv4l uv4l-raspicam`
+
 `sudo apt-get install uv4l-raspicam-extras`
 
 modify the file:
