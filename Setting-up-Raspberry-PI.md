@@ -1,4 +1,4 @@
-# First steps
+## First steps
 
 logon and:
 
@@ -6,7 +6,7 @@ logon and:
 
 `sudo apt-get upgrade`
 
-# Installing the user-mode video driver
+## Installing the user-mode video driver
 Execute:
 
 `wget http://www.linux-projects.org/listing/uv4l_repo/lrkey.asc && sudo apt-key add ./lrkey.asc`
