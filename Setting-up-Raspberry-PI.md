@@ -14,9 +14,11 @@ On File:
 
 `/etc/apt/sources.list`
 add:
+
 `deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/ wheezy main`
 
 Execute:
+
 `sudo apt-get update`
 `sudo apt-get install uv4l uv4l-raspicam`
 `sudo apt-get install uv4l-raspicam-extras`
@@ -32,6 +34,7 @@ as follows:
 On file: 
 
 `~/.bashrc `
+
 add:
 
 `export LD_PRELOAD=/usr/lib/uv4l/uv4lext/armv6l/libuv4lext.so`
