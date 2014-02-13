@@ -12,4 +12,8 @@ update firmware:
 
 > sudo rpi-update
 
-[Setup camera module](https://github.com/previ/coderbot/wiki/Camera-mudule)
+1. [Setup camera module](https://github.com/previ/coderbot/wiki/Camera-module)
+1. [Setup PIGPIOD](https://github.com/previ/coderbot/wiki/PIGPIO)
+1. [Setup SimpleCV](https://github.com/previ/coderbot/wiki/SimpleCV)
+1. [Setup Wi-Fi](https://github.com/previ/coderbot/wiki/Wi-Fi)
+1. [Setup Scratch for GPIO](https://github.com/previ/coderbot/wiki/Scratch-for-GPIO) (optional)
