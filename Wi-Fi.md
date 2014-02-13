@@ -74,11 +74,13 @@ as follows:
 
 
 **dnsmasq (DHCP and DNS server)**
+
 Execute:
 
 `sudo apt-get install dnsmasq`
 
 Edit the file:
+
 `sudo nano /etc/dnsmasq.conf`
 
 as follow:
