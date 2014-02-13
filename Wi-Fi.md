@@ -3,6 +3,7 @@
 Prerequisites: a wi-fi adapter supporting "AP" (access point, or master) mode, such as Ralink RT5370.
 
 **hostapd (Access Point manager)**
+
 Execute:
 
 `sudo apt-get install hostapd`
