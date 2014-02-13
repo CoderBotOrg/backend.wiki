@@ -6,35 +6,35 @@ Prerequisites: a wi-fi adapter supporting "AP" (access point, or master) mode, s
 
 Execute:
 
-`sudo apt-get install hostapd`
+> sudo apt-get install hostapd
 
 edit the file:
 
-`sudo nano /etc/network/interfaces`
+> sudo nano /etc/network/interfaces
 
 as follows:
 
-`auto lo`
+> auto lo
 
-`iface lo inet loopback`
+> iface lo inet loopback
 
-`iface eth0 inet dhcp`
-
-
-`#allow-hotplug wlan0`
-
-`#iface wlan0 inet manual`
-
-`#wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf`
-
-`#iface default inet dhcp`
+> iface eth0 inet dhcp
 
 
-`iface wlan0 inet static`
+> #allow-hotplug wlan0
 
-`address 10.0.0.1`
+> #iface wlan0 inet manual
 
-`netmask 255.255.255.0`
+> #wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
+
+> #iface default inet dhcp
+
+
+> iface wlan0 inet static
+
+> address 10.0.0.1
+
+> netmask 255.255.255.0
 
 edit the file:
 
@@ -42,51 +42,51 @@ edit the file:
 
 as follows:
 
-`interface=wlan0                             `
+> interface=wlan0                             `
 
-`driver=nl80211`
+> driver=nl80211
 
-`ctrl_interface=/var/run/hostapd`
+> ctrl_interface=/var/run/hostapd
 
-`ctrl_interface_group=0`
+> ctrl_interface_group=0
 
-`ssid=coderbot`
+> ssid=coderbot
 
-`hw_mode=g`
+> hw_mode=g
 
-`channel=8`
+> channel=8
 
-`wpa=2`
+> wpa=2
 
-`wpa_passphrase=coderbot`
+> wpa_passphrase=coderbot
 
-`wpa_key_mgmt=WPA-PSK`
+> wpa_key_mgmt=WPA-PSK
 
-`wpa_pairwise=CCMP`
+> wpa_pairwise=CCMP
 
-`rsn_pairwise=CCMP`
+> rsn_pairwise=CCMP
 
-`beacon_int=100`
+> beacon_int=100
 
-`auth_algs=3`
+> auth_algs=3
 
-`wmm_enabled=1`
+> wmm_enabled=1
 
 
 **dnsmasq (DHCP and DNS server)**
 
 Execute:
 
-`sudo apt-get install dnsmasq`
+> sudo apt-get install dnsmasq
 
 Edit the file:
 
-`sudo nano /etc/dnsmasq.conf`
+> sudo nano /etc/dnsmasq.conf
 
 as follow:
 
-`interface=wlan0 # To get dnsmasq to listen only on wlan0.`
+> interface=wlan0 # To get dnsmasq to listen only on wlan0.
 
-`dhcp-range=10.0.0.2,10.0.0.5,255.255.255.0,12h # This sets the available range from 10.0.0.2 to 10.0.0.5`
+> dhcp-range=10.0.0.2,10.0.0.5,255.255.255.0,12h # This sets the available range from 10.0.0.2 to 10.0.0.5
 
-`dhcp-authoritative`
+> dhcp-authoritative
