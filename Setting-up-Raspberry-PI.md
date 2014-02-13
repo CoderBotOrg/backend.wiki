@@ -12,4 +12,4 @@ update firmware:
 
 > sudo rpi-update
 
-[Setup camera module](https://github.com/previ/coderbot/wiki/Camera_module)
+[Setup camera module](https://github.com/previ/coderbot/wiki/Camera-module)
