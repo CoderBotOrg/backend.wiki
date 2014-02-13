@@ -21,13 +21,13 @@ as follows:
 > iface eth0 inet dhcp
 
 
-> #allow-hotplug wlan0
+> \#allow-hotplug wlan0
 
-> #iface wlan0 inet manual
+> \#iface wlan0 inet manual
 
-> #wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
+> \#wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
 
-> #iface default inet dhcp
+> \#iface default inet dhcp
 
 
 > iface wlan0 inet static
