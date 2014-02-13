@@ -16,7 +16,7 @@ Edit the file:
 
 add the following line:
 
-`deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/ wheezy main'
+`deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/ wheezy main`
 
 
 Execute:
@@ -44,5 +44,5 @@ add the following line:
 `export LD_PRELOAD=/usr/lib/uv4l/uv4lext/armv6l/libuv4lext.so`
 
 Reference
-[Camera setup](http://www.raspberrypi.org/camera)
-[Driverl setup](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14)
+* [Camera setup](http://www.raspberrypi.org/camera)
+* [Driverl setup](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14)
