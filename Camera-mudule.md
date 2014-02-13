@@ -1,48 +1,49 @@
 ### Setup
 
-`sudo raspi-config`
+> sudo raspi-config
 
 
 Navigate to "camera", select "enable" then reboot.
 
 ### Uv4l driver setup
+
 Execute:
 
-`wget http://www.linux-projects.org/listing/uv4l_repo/lrkey.asc && sudo apt-key add ./lrkey.asc`
+> wget http://www.linux-projects.org/listing/uv4l_repo/lrkey.asc && sudo apt-key add ./lrkey.asc
 
 Edit the file:
 
-`/etc/apt/sources.list`
+> nano /etc/apt/sources.list
 
 add the following line:
 
-`deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/ wheezy main`
+> deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/ wheezy main
 
 
 Execute:
 
-`sudo apt-get update`
+> sudo apt-get update
 
-`sudo apt-get install uv4l uv4l-raspicam`
+> sudo apt-get install uv4l uv4l-raspicam
 
-`sudo apt-get install uv4l-raspicam-extras`
+> sudo apt-get install uv4l-raspicam-extras
 
 edit the file:
 
-`/etc/init.d/uv4l_raspicam.sh`
+> nano /etc/init.d/uv4l_raspicam.sh
 
-as follows:
+modify the line as follows:
 
-`uv4l --driver raspicam --auto-video_nr --encoding yuv420 --nopreview`
+> uv4l --driver raspicam --auto-video_nr **--encoding yuv420 --nopreview**
 
 
 Edit the file:
 
-`~/.bashrc`
+> nano ~/.bashrc
 
 add the following line:
 
-`export LD_PRELOAD=/usr/lib/uv4l/uv4lext/armv6l/libuv4lext.so`
+> export LD_PRELOAD=/usr/lib/uv4l/uv4lext/armv6l/libuv4lext.so
 
 Reference
 * [Camera setup](http://www.raspberrypi.org/camera)
