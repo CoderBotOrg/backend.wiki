@@ -14,10 +14,10 @@ Execute:
 
 To make pigpiod run as daemon:
 
-`sudo cp /etc/init.d/uv4l_raspicam.sh /etc/init.d/pigpiod`
+> sudo cp /etc/init.d/uv4l_raspicam.sh /etc/init.d/pigpiod
 
-`sudo nano /etc/init.d/pigpiod`
+> sudo nano /etc/init.d/pigpiod
 
-modify as necessary and then:
+modify as necessary, then:
 
-`update-rc.d pigpiod defaults`
+> `update-rc.d pigpiod defaults`
