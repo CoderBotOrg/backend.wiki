@@ -1,6 +1,7 @@
 ### Setup
 
 Execute:
+
 `sudo wget http://goo.gl/dANpKr -O isgh.sh`
 
 `sudo bash isgh.sh`
