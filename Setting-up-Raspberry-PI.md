@@ -16,4 +16,5 @@ update firmware:
 1. [Setup PIGPIO](https://github.com/previ/coderbot/wiki/PIGPIO-(GPIO-daemon))
 1. [Setup SimpleCV](https://github.com/previ/coderbot/wiki/SimpleCV)
 1. [Setup Wi-Fi](https://github.com/previ/coderbot/wiki/Wi-Fi)
+1. [Setup audio and speech](https://github.com/previ/coderbot/wiki/Audio and speech)
 1. [Setup Scratch for GPIO](https://github.com/previ/coderbot/wiki/Scratch-for-GPIO) (optional)
