@@ -10,12 +10,19 @@ Edit file asound.conf
 add the following:
 
 > pcm.!default {
+
 > type hw
+
 > card 0
+
 > }
+
 > ctl.!default {
+
 > type hw
+
 > card 0
+
 > }
 
 the reboot
