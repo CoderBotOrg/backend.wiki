@@ -25,4 +25,4 @@ add the following:
 
 > }
 
-the reboot
+then reboot
