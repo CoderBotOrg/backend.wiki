@@ -26,3 +26,8 @@ add the following:
 > }
 
 then reboot
+
+### Setup text to speech
+
+> sudo apt-get install espeak
+
