@@ -39,11 +39,11 @@ modify the line as follows:
 
 Edit the file:
 
-> nano ~/.bashrc
+> sudo nano /etc/ld.so.preload
 
 add the following line:
 
-> export LD_PRELOAD=/usr/lib/uv4l/uv4lext/armv6l/libuv4lext.so
+> /usr/lib/uv4l/uv4lext/armv6l/libuv4lext.so
 
 Reference
 * [Camera setup](http://www.raspberrypi.org/camera)
