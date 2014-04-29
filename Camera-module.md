@@ -36,15 +36,6 @@ modify the line as follows:
 
 > uv4l --driver raspicam --auto-video_nr **--encoding yuv420 --nopreview**
 
-
-Edit the file:
-
-> sudo nano /etc/ld.so.preload
-
-add the following line:
-
-> /usr/lib/uv4l/uv4lext/armv6l/libuv4lext.so
-
 Reference
 * [Camera setup](http://www.raspberrypi.org/camera)
 * [Driverl setup](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14)
