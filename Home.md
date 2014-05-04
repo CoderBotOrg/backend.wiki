@@ -10,4 +10,7 @@ Remote control
 ![](https://googledrive.com/host/0B0WH-R3RUJc9Tjd0M1Vfb3FPNWM/photo1.jpg)
 Programming
 ![](https://googledrive.com/host/0B0WH-R3RUJc9Tjd0M1Vfb3FPNWM/photo2.jpg)
+
+## Guides
 [Setting up Raspberry PI](Setting-up-Raspberry-PI)
+[Setting up CoderBot software](Setting-up-CoderBot)
