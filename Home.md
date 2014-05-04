@@ -8,8 +8,7 @@ The bot can be controlled by any computer or tablet via a web-based application 
  
 CoderBot can be used in two different ways:
 * as a remotely operated "drone": it is possible to pilot it remotely, while the camera stream is (slowly) sent to the controlling browser.
-* as a programmable "robot": it is possible to write programs using a scratch-like language (blockly extended with custom blocks) 
-
+* as a programmable "robot": it is possible to write programs using a [scratch](http://scratch.mit.edu/)-like language ([blockly](https://code.google.com/p/blockly/), extended with custom blocks) 
 
 The bot:
 ![](https://lh3.googleusercontent.com/-I78bUHgzyps/U1VK8A-bRXI/AAAAAAAAKig/zRdd4ngxpew/w775-h581-no/IMG_20140421_183024.jpg) 
