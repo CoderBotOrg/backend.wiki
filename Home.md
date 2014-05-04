@@ -1,5 +1,6 @@
-Welcome to the coderbot wiki!
+# Welcome to the CoderBot wiki!
 
+## Description
 CoderBot is a Linux-based, Raspberry PI-powered educational robot.
 
 The robot is a simple three wheel vehicle (two wheels drive plus a free caster on the back) and uses the integrated Raspberry camera module as a sensor.
