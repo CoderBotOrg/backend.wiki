@@ -12,7 +12,7 @@ CoderBot can be used in two different ways:
 * as a programmable "robot": it is possible to write programs using a [scratch](http://scratch.mit.edu/)-like language ([blockly](https://code.google.com/p/blockly/), extended with custom blocks) 
 
 The bot:
-![](https://googledrive.com/host/0B0WH-R3RUJc9Tjd0M1Vfb3FPNWM/chassis_plexi_1.jpg) 
+![](https://googledrive.com/host/0B0WH-R3RUJc9Tjd0M1Vfb3FPNWM/chassis_plexi_1) 
 
 The UI:
 Remote control
