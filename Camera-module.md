@@ -9,11 +9,11 @@ Navigate to "camera", select "enable" then reboot.
 
 Execute:
 
-> wget http://www.linux-projects.org/listing/uv4l_repo/lrkey.asc && sudo apt-key add ./lrkey.asc
+> sudo wget http://www.linux-projects.org/listing/uv4l_repo/lrkey.asc && sudo apt-key add ./lrkey.asc
 
 Edit the file:
 
-> nano /etc/apt/sources.list
+> sudo nano /etc/apt/sources.list
 
 add the following line:
 
