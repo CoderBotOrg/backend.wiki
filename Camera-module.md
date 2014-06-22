@@ -30,7 +30,7 @@ Execute:
 
 edit the file:
 
-> nano /etc/init.d/uv4l_raspicam.sh
+> sudo nano /etc/init.d/uv4l_raspicam.sh
 
 modify the line as follows:
 
@@ -38,4 +38,4 @@ modify the line as follows:
 
 Reference
 * [Camera setup](http://www.raspberrypi.org/camera)
-* [Driverl setup](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14)
+* [Driver setup](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14)
