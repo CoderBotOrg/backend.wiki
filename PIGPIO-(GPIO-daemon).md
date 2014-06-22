@@ -20,4 +20,4 @@ To make pigpiod run as daemon:
 
 modify as necessary, then:
 
-> update-rc.d pigpiod defaults
+> sudo update-rc.d pigpiod defaults
