@@ -72,6 +72,15 @@ as follows:
 
 > wmm_enabled=1
 
+Execute:
+
+> sudo nano /etc/default/hostapd
+
+as follows:
+
+> DAEMON_CONF="/etc/hostapd/hostapd.conf"
+
+
 
 **dnsmasq (DHCP and DNS server)**
 
