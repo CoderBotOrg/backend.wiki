@@ -42,10 +42,8 @@ edit the file:
 
 as follows:
 
-> interface=wlan0                             `
-
+> interface=wlan0
 > driver=nl80211
-
 > ctrl_interface=/var/run/hostapd
 
 > ctrl_interface_group=0
