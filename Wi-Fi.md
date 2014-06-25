@@ -72,7 +72,7 @@ as follows:
 
 > wmm_enabled=1
 
-Execute:
+edit the file:
 
 > sudo nano /etc/default/hostapd
 
@@ -99,3 +99,5 @@ as follow:
 > dhcp-range=10.0.0.2,10.0.0.5,255.255.255.0,12h # This sets the available range from 10.0.0.2 to 10.0.0.5
 
 > dhcp-authoritative
+
+After a reboot a "coderbot" wifi network should be available (password: "coderbot")
