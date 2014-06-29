@@ -34,7 +34,7 @@ get the file with the following command:
 
 In order to use the adapter in AP (Access Point) mode, a custom hostapd executable and configuration is required.
 
-Install the standard 1.0 hostapd following the [istructions here](https://github.com/previ/coderbot/wiki/Wi-Fi#hostapd)
+Install the standard 1.0 hostapd following the [istructions here](https://github.com/previ/coderbot/wiki/Wi-Fi#hostapd-access-point-manager)
  
 Then, get the customized executable:
 
@@ -52,5 +52,10 @@ Then, get the customized executable:
 
 Modify the hostapd configuration with the command:
 
-> 
-Reboot and configure dnsmasq as [explained here](https://github.com/previ/coderbot/wiki/Wi-Fi#dnsmasq-dhcp-and-dns-server)
+> sudo nano /etc/hostapd/hostapd.conf
+
+Modify the line "driver" as follows:
+
+> driver=rtl871xdrv
+
+Save the file and reboot, the configure dnsmasq as [explained here](https://github.com/previ/coderbot/wiki/Wi-Fi#dnsmasq-dhcp-and-dns-server)
