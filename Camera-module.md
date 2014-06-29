@@ -34,7 +34,7 @@ edit the file:
 
 modify the line as follows:
 
-> uv4l --driver raspicam --auto-video_nr **--encoding yuv420 --nopreview --shutter 10000
+> uv4l --driver raspicam --auto-video_nr --encoding yuv420 --nopreview --shutter 10000
 
 Reference
 * [Camera setup](http://www.raspberrypi.org/camera)
