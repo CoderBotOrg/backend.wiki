@@ -30,9 +30,13 @@ get the file with the following command:
 
 > sudo depmod -a
 
-In order to use the adapter in AP (Access Point) mode, a custom hostapd is required.
+## hostapd (Access Point)
 
-To get it:
+In order to use the adapter in AP (Access Point) mode, a custom hostapd executable and configuration is required.
+
+Install the standard 1.0 hostapd following the [istructions here](https://github.com/previ/coderbot/wiki/Wi-Fi#hostapd)
+ 
+Then, get the customized executable:
 
 > wget http://www.daveconroy.com/wp3/wp-content/uploads/2013/07/hostapd.zip
 
@@ -46,4 +50,7 @@ To get it:
 
 > sudo chmod 755 /usr/sbin/hostapd
 
-Reboot and configure dnsmasq as [explained here](https://github.com/previ/coderbot/wiki/Wi-Fi)
+Modify the hostapd configuration with the command:
+
+> 
+Reboot and configure dnsmasq as [explained here](https://github.com/previ/coderbot/wiki/Wi-Fi#dnsmasq-dhcp-and-dns-server)
