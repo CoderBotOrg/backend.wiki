@@ -1,11 +1,11 @@
-### Setup
+# Setup
 
 Prerequisites: a wi-fi adapter supporting "AP" (access point, or master) mode, such as Ralink RT5370.
 
 In case you are using a Realtek 8188 or 8192 based adapter, follow these instructions for Realtek 8188 Wi-Fi adapter.
 
 
-**hostapd (Access Point manager)**
+## hostapd (Access Point manager)**
 
 Execute:
 
@@ -85,7 +85,7 @@ as follows:
 
 
 
-**dnsmasq (DHCP and DNS server)**
+## dnsmasq (DHCP and DNS server)**
 
 Execute:
 
