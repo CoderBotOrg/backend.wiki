@@ -46,4 +46,4 @@ To get it:
 
 > sudo chmod 755 /usr/sbin/hostapd
 
-Reboot and configure dnsmasq as explained here
+Reboot and configure dnsmasq as [explained here](https://github.com/previ/coderbot/wiki/Wi-Fi)
