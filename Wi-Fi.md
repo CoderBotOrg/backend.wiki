@@ -41,7 +41,7 @@ as follows:
 
 edit the file:
 
-`sudo nano /etc/hostapd/hostapd.conf`
+> sudo nano /etc/hostapd/hostapd.conf
 
 as follows:
 
