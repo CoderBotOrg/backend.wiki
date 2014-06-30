@@ -2,7 +2,7 @@
 
 Execute:
 
-> sudo raspi-config => Advanced options e impostare la memoria per la gpu a 16MB (da 128MB)
+> sudo raspi-config => Advanced options and set gpu memory to 16MB (from te predefined 128MB)
 
 > sudo apt-get install python-pygame python-scipy python-numpy
 
@@ -17,3 +17,5 @@ Execute:
 > sudo pip install https://github.com/sightmachine/SimpleCV/zipball/master
 
 > sudo pip install svgwrite
+
+> sudo raspi-config => Advanced options and reset gpu memory to 128MB
