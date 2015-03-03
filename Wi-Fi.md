@@ -99,8 +99,14 @@ as follow:
 
 > interface=wlan0 # To get dnsmasq to listen only on wlan0.
 
-> dhcp-range=10.0.0.2,10.0.0.5,255.255.255.0,12h # This sets the available range from 10.0.0.2 to 10.0.0.5
+> dhcp-range=10.0.0.2,10.0.0.10,255.255.255.0,12h # This sets the available range from 10.0.0.2 to 10.0.0.5
 
 > dhcp-authoritative
+
+> dhcp-option=252,"\n"
+
+> no-resolv
+
+> no-poll
 
 After a reboot a "coderbot" wifi network should be available (password: "coderbot")
