@@ -40,6 +40,6 @@ Reference
 * [Camera setup](http://www.raspberrypi.org/camera)
 * [Driver setup](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14)
 
-# Install MP4box (video processing software)
+### Install MP4box (video processing software)
 
 > sudo apt-get install gpac
