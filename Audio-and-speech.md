@@ -29,7 +29,7 @@ then reboot
 
 ### Setup pyaudio
 
-> sudo pip install pyaudio
+> sudo apt-get install python-pyaudio
 
 
 ### Setup text to speech
