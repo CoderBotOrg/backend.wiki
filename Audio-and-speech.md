@@ -27,6 +27,11 @@ add the following:
 
 then reboot
 
+### Setup pyaudio
+
+> sudo pip install pyaudio
+
+
 ### Setup text to speech
 
 > sudo apt-get install espeak
