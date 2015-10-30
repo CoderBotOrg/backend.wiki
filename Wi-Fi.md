@@ -110,3 +110,36 @@ as follow:
 > no-poll
 
 After a reboot a "coderbot" wifi network should be available (password: "coderbot")
+
+## Avahi (mDNS)
+
+Avahi daemon implements the mDNS (multicast DNS) which allows the raspberry to be located as coderbot.local when connected to a private WiFi (WiFi mode "Client").
+
+> sudo apt-get install avahi-daemon
+
+To change the hostname from "raspberrypi" to "coderbot" edit the file:
+
+> sudo vi /etc/hosts
+
+and modify the line:
+
+> 127.0.1.1      raspberrypi
+
+to
+
+> 127.0.1.1      coderbot
+
+Modify the file:
+
+> sudo vi /etc/hostname
+
+from this
+
+> raspberrypi
+
+to this
+
+> coderbot
+
+then reboot, the raspberry will be discovered as coderbot.local
+
