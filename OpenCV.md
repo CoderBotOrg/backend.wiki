@@ -39,8 +39,11 @@ Clone OpenCV 3.0 from repository:
 Clone opencv_contrib repo:
 
 > cd ~
+
 > git clone https://github.com/Itseez/opencv_contrib.git
+
 > cd opencv_contrib
+
 > git checkout 3.0.0
 
 
