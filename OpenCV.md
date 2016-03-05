@@ -49,7 +49,7 @@ Clone opencv_contrib repo:
 
 Install numpy:
 
-> pip install numpy
+> sudo apt-get install python-numpy
 
 
 Configure OpenCV build:
