@@ -31,10 +31,6 @@ Clone OpenCV 3.0 from repository:
 
 > git clone https://github.com/Itseez/opencv.git
 
-> cd opencv
-
-> git checkout 3.0.0
-
 
 Clone opencv_contrib repo:
 
@@ -42,9 +38,6 @@ Clone opencv_contrib repo:
 
 > git clone https://github.com/Itseez/opencv_contrib.git
 
-> cd opencv_contrib
-
-> git checkout 3.0.0
 
 
 Install numpy:
@@ -76,6 +69,11 @@ Configure OpenCV build:
 Build OpenCV:
 
 > make -j4
+
+
+Install OpenCV:
+
+> sudo make install
 
 
 Reset memory partition
