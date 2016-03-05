@@ -25,18 +25,31 @@ Install required video I/O packages:
 
 > sudo apt-get install libatlas-base-dev gfortran
 
+Install Tesseract
+
+> sudo apt-get install tesseract-ocr tesseract-ocr-dev
+
+
+
 Clone OpenCV 3.0 from repository:
 
 > cd ~
 
 > git clone https://github.com/Itseez/opencv.git
 
+> cd opencv
+
+> git checkout 3.0.0
 
 Clone opencv_contrib repo:
 
 > cd ~
 
 > git clone https://github.com/Itseez/opencv_contrib.git
+
+> cd opencv_contrib
+
+> git checkout 3.0.0
 
 
 
