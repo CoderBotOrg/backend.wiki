@@ -75,6 +75,11 @@ Install OpenCV:
 
 > sudo make install
 
+Remove source files
+
+> cd ~
+
+> rm -rvf opencv*
 
 Reset memory partition
 
