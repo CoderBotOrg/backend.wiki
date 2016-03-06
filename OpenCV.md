@@ -25,9 +25,9 @@ Install required video I/O packages:
 
 > sudo apt-get install libatlas-base-dev gfortran
 
-Install Tesseract
+Install Tesseract and Leptonica
 
-> sudo apt-get install tesseract-ocr tesseract-ocr-dev
+> sudo apt-get install tesseract-ocr tesseract-ocr-eng libtesseract-dev libleptonica-dev
 
 
 
