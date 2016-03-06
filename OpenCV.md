@@ -11,7 +11,7 @@ Install build tools:
 > sudo apt-get install build-essential git cmake pkg-config
 
 Install packages used to load various image formats from disk:
-> sudo apt-get install libjpeg8-dev libtiff4-dev libjasper-dev libpng12-dev
+> sudo apt-get install libjpeg8-dev libtiff4-dev libjasper-dev libpng12-dev libjpeg-dev
 
 Install required video I/O packages:
 
@@ -57,6 +57,13 @@ Install numpy:
 
 > sudo apt-get install python-numpy
 
+Install Pillow (PIL)
+
+> sudo pip install pillow
+
+Install PiCamera
+
+> sudo apt-get install python-picamera
 
 Configure OpenCV build:
 
