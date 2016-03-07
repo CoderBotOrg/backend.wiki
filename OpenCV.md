@@ -31,7 +31,7 @@ Install Tesseract and Leptonica
 
 
 
-Clone OpenCV 3.0 from repository:
+Clone OpenCV 3.1 from repository:
 
 > cd ~
 
@@ -39,7 +39,7 @@ Clone OpenCV 3.0 from repository:
 
 > cd opencv
 
-> git checkout 3.0.0
+> git checkout 3.1.0
 
 Clone opencv_contrib repo:
 
@@ -49,7 +49,7 @@ Clone opencv_contrib repo:
 
 > cd opencv_contrib
 
-> git checkout 3.0.0
+> git checkout 3.1.0
 
 
 
