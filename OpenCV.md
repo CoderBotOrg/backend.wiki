@@ -11,7 +11,7 @@ Install build tools:
 > sudo apt-get install build-essential git cmake pkg-config
 
 Install packages used to load various image formats from disk:
-> sudo apt-get install libjpeg8-dev libtiff4-dev libjasper-dev libpng12-dev libjpeg-dev
+> sudo apt-get install libtiff4-dev libjasper-dev libpng12-dev libjpeg-dev
 
 Install required video I/O packages:
 
