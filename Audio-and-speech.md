@@ -31,6 +31,8 @@ then reboot
 
 > sudo apt-get install python-pyaudio
 
+> sudo apt-get install libportaudio0 libportaudio2 libportaudiocpp0 portaudio19-dev
+
 
 ### Setup text to speech
 
