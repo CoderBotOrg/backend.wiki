@@ -29,7 +29,9 @@ Install Tesseract and Leptonica
 
 > sudo apt-get install tesseract-ocr tesseract-ocr-eng libtesseract-dev libleptonica-dev
 
+Install zbar (QR Code support)
 
+> sudo apt-get install python-zbar
 
 Clone OpenCV 3.1 from repository:
 
