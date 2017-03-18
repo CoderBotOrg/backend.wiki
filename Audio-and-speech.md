@@ -25,6 +25,19 @@ add the following:
 
 > }
 
+create file /etc/modprobe.d/alsa-base.conf
+
+> sudo nano /etc/modprobe.d/alsa-base.conf
+
+with the following content:
+
+> options snd_usb_audio index=0
+
+> options snd_bcm2835 index=1
+
+> options snd slots=snd_usb_audio,snd_bcm2835
+
+
 then reboot
 
 ### Setup pyaudio
