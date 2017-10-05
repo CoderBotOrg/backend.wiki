@@ -1,6 +1,8 @@
 ### Setup
 
-> sudo raspi-config
+```bash
+sudo raspi-config`
+```
 
 Navigate to "camera", select "enable" then reboot.
 
