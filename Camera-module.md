@@ -1,8 +1,8 @@
 ### Setup
 
 ```bash
-sudo raspi-config`
-`
+sudo raspi-config
+```
 
 Navigate to "camera", select "enable" then reboot.
 
@@ -10,4 +10,4 @@ Navigate to "camera", select "enable" then reboot.
 
 ```bash
 sudo apt-get install gpac
-`
+```
