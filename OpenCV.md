@@ -33,7 +33,7 @@ Install zbar (QR Code support)
 
 > sudo apt-get install python-zbar
 
-Clone OpenCV 3.2 from repository:
+Clone OpenCV 3.3 from repository:
 
 > cd ~
 
@@ -41,7 +41,7 @@ Clone OpenCV 3.2 from repository:
 
 > cd opencv
 
-> git checkout 3.2.0
+> git checkout 3.3.0
 
 Clone opencv_contrib repo:
 
@@ -51,7 +51,7 @@ Clone opencv_contrib repo:
 
 > cd opencv_contrib
 
-> git checkout 3.2.0
+> git checkout 3.3.0
 
 
 
@@ -90,7 +90,7 @@ Configure OpenCV build:
 
 Build OpenCV:
 
-> make -j4
+> make -j2
 
 
 Install OpenCV:
