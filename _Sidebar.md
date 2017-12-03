@@ -2,7 +2,7 @@
 
 #### [Python API](Python-API)
 
-### Configuration
+## Configuration
 
 #### [Audio and speech](Audio-and-speech)
 
