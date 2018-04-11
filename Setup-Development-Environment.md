@@ -12,9 +12,6 @@ wget https://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2018-0
 
 [DOWNLOAD IMG RASPBIAN + KERNEL + UNZIP]
 
-```
-unzip 2018-03-13-raspbian-stretch-lite.zip
-```
 
 ```
 wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/kernel-qemu-4.9.59-stretch
@@ -22,6 +19,14 @@ wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/kernel-qemu-4.9.5
 
 ```
 wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/versatile-pb.dtb
+```
+
+```
+unzip 2018-03-13-raspbian-stretch-lite.zip
+```
+
+```
+rm 2018-03-13-raspbian-stretch-lite.zip
 ```
 
 ```
