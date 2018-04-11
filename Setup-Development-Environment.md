@@ -30,16 +30,15 @@ rm 2018-03-13-raspbian-stretch-lite.zip
 ```
 
 ```
-qemu-system-arm -kernel kernel-qemu-4.9.59-stretch \
-                  -cpu arm1176 \
-                  -m 256 \
-                  -M versatilepb \
-                  -no-reboot \
-                  -serial stdio \
-                  -append "root=/dev/sda2 panic=1 rootfstype=ext4 rw init=/bin/bash" \
-                  -hda 2018-03-13-raspbian-stretch-lite.img \
-              -net nic -net user,hostfwd=tcp::2222-:22 \
-              -dtb ./versatile-pb.dtb
+sudo qemu-system-arm -kernel ./qemu-rpi-kernel/kernel-qemu-4.9.59-stretch \                                                                                       
+                              -append "root=/dev/sda2 panic=1 rootfstype=ext4 rw" \
+                              -hda 2018-03-13-raspbian-stretch-lite.qcow  \
+                              -cpu arm1176 -m 256 \
+                              -machine versatilepb \
+                              -no-reboot \
+                              -serial stdio \
+                              -dtb ./qemu-rpi-kernel/versatile-pb.dtb \
+                              -net nic -net user,hostfwd=tcp::3333-:3333
 ```
 
 ```
