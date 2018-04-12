@@ -9,23 +9,26 @@ The first macro-step is composed in two mutually exclusive options: _Preparation
 
 ## Preparation of the Virtual Machine (qemu)
 
-**Requirements:**
+### Requirements
+**Packages:**
 * qemu-system-arm (>= 2.11)
 
 **Recommended distros:**
 * Ubuntu 18.04 or higher
 
-On Debian and Debian-based distros:
+### Install qemu
+On **Debian** and **Debian-based** distros:
 ```
 sudo apt install qemu-system-arm
 ```
 
+### Install the Virtual Machine
 Create the directories that will host our virtual machine's files:
 ```
 mkdir ~/rasp-qemu && mkdir ~/rasp-qemu/qemu-rpi-kernel
 ```
 
-Move into qemu-rpi-kernel folder and download the patched kernel and its _.dtb_:
+Move into _qemu-rpi-kernel_ folder and _download_ the **patched kernel** and its _.dtb_:
 ```
 cd ~/rasp-qemu/qemu-rpi-kernel
 ```
@@ -36,7 +39,7 @@ wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/kernel-qemu-4.9.5
 wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/versatile-pb.dtb
 ```
 
-Move to the parent folder, download and unzip Raspbian's image:
+Move to the _parent folder_, _download_ and _unzip_ Raspbian's image:
 ```
 cd ..
 ```
@@ -47,7 +50,7 @@ wget https://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2018-0
 unzip 2018-03-13-raspbian-stretch-lite.zip && rm 2018-03-13-raspbian-stretch-lite.zip
 ```
 
-Create an executable file and give execution permission:
+Create an **executable file** and give _execution permission_:
 ```
 echo "qemu-system-arm -kernel ./qemu-rpi-kernel/kernel-qemu-4.9.59-stretch \
                    -append 'root=/dev/sda2 panic=1 rootfstype=ext4 rw' \
@@ -61,13 +64,15 @@ echo "qemu-system-arm -kernel ./qemu-rpi-kernel/kernel-qemu-4.9.59-stretch \
                    -net nic -net user,hostfwd=tcp::2222-:22" > coderbot.sh && chmod +x coderbot.sh
 ```
 
-Execute the .sh file, _et voilà_!
+Execute the **.sh** file, _et voilà_!
 ```
 ./coderbot.sh
 ```
 
 ### Enable SSH
-Now we'll have to mount the _boot_ partition. The problem is that the .img are raw images of a whole disk. That means they start with a _bootloader_ and a _partition table_. We have to find out the offset of the partition and mount it with the offset option of mount.
+In order to **enable SSH permanently** from the _first boot_, we'll have to _create an empty file_ named "**ssh**" (without extension) into the **boot partition**.
+
+Now we'll have to mount the _boot_ partition. The problem is that the .img files are raw images of a whole disk. That means they start with a _bootloader_ and a _partition table_. We have to find out the **offset of the partition** in bytes and _mount it_ with the offset option of `mount`.
 ```
 fdisk -l 2018-03-13-raspbian-stretch-lite.img
 ```
@@ -85,10 +90,13 @@ Device                                Boot Start     End Sectors  Size Id Type
 2018-03-13-raspbian-stretch-lite.img2      98304 3629055 3530752  1,7G 83 Linux
 ```
 
-We can use these data to calculate the offset. In my case:
-> 512 bytes of sector size * 8192 start secotor = 4194304 bytes of offset
+We can use these data to calculate the **offset in bytes** with this formula:
+> sector size in bytes * start sector offset = offset in bytes
 
-Now that we have the offset we can mount our partition in a temporary folder:
+In my case:
+> 512 bytes of sector size * 8192 start sector = 4194304 bytes of offset
+
+Now that we have the **offset** we can **mount** our partition in a _temporary folder_:
 ```
 mkdir tmp && sudo mount -o loop,offset=4194304 2018-03-13-raspbian-stretch-lite.img tmp
 ```
@@ -98,9 +106,12 @@ We create an empty file named "**boot**" inside the boot partition:
 sudo touch tmp/ssh
 ```
 
-Now we umount the partition:
+Now we **umount** the _partition_ and **delete** the _temporary folder_:
 ```
 sudo umount tmp
+```
+```
+rm -d tmp
 ```
 
 ### Enable SSH Key-Based Authentication
