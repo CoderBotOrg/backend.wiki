@@ -15,6 +15,7 @@ The first macro-step is composed in two mutually exclusive options: _Preparation
 
 **Recommended distros:**
 * Ubuntu 18.04 or higher
+* Debian 10 *Buster* or higher
 
 ### Install qemu
 On **Debian** and **Debian-based** distros:
