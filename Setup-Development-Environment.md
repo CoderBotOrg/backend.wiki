@@ -9,6 +9,8 @@ The first macro-step is composed in two mutually exclusive options: _Preparation
 
 ## Preparation of the Virtual Machine (qemu)
 
+You can release the mouse lock with <kbd>L-CTRL</kbd> + <kbd>L-ALT</kbd> or <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>G</kbd>
+
 ### Requirements
 **Packages:**
 * qemu-system-arm (>= 2.11)
