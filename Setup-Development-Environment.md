@@ -32,22 +32,14 @@ mkdir ~/rasp-qemu && mkdir ~/rasp-qemu/qemu-rpi-kernel
 Move into _qemu-rpi-kernel_ folder and _download_ the **patched kernel** and its _.dtb_:
 ```
 cd ~/rasp-qemu/qemu-rpi-kernel
-```
-```
 wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/kernel-qemu-4.9.59-stretch
-```
-```
 wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/versatile-pb.dtb
 ```
 
 Move to the _parent folder_, _download_ and _unzip_ Raspbian's image:
 ```
 cd ..
-```
-```
 wget https://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2018-03-14/2018-03-13-raspbian-stretch-lite.zip
-```
-```
 unzip 2018-03-13-raspbian-stretch-lite.zip && rm 2018-03-13-raspbian-stretch-lite.zip
 ```
 
