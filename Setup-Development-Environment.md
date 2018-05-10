@@ -5,6 +5,19 @@ The first macro-step is composed in two mutually exclusive options: _Preparation
 
 > **Note:** The _VM option_ is for _testing_ and _development_ purposes **only**.
 
+
+## Table of Contents
+- [Preparation of the Machine](#preparation-of-the-machine)
+  * [Preparation of the Virtual Machine (qemu)](#preparation-of-the-virtual-machine-qemu)
+    + [Requirements](#requirements)
+    + [Install qemu](#install-qemu)
+    + [Install the Virtual Machine](#install-the-virtual-machine)
+    + [Enable SSH](#enable-ssh)
+    + [Enable SSH Key-Based Authentication](#enable-ssh-key-based-authentication)
+  * [Preparation of the Physical Machine (Raspberry Pi)](#preparation-of-the-physical-machine-raspberry-pi)
+- [Preparation of the Environment](#preparation-of-the-environment)
+
+
 # Preparation of the Machine
 
 ## Preparation of the Virtual Machine (qemu)
