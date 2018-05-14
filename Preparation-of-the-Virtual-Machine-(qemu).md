@@ -27,11 +27,9 @@ wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/kernel-qemu-4.9.5
 wget https://github.com/dhruvvyas90/qemu-rpi-kernel/raw/master/versatile-pb.dtb
 ```
 
-Move to the _parent folder_, _download_ and _unzip_ Raspbian's image:
+Move to the _parent folder_:
 ```
 cd ..
-wget https://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2018-03-14/2018-03-13-raspbian-stretch-lite.zip
-unzip 2018-03-13-raspbian-stretch-lite.zip && rm 2018-03-13-raspbian-stretch-lite.zip
 ```
 
 Create an **executable file** and give _execution permission_:
