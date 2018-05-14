@@ -51,51 +51,6 @@ Execute the **.sh** file, _et voilà_!
 ./coderbot.sh
 ```
 
-### Enable SSH
-In order to **enable SSH permanently** from the _first boot_, we'll have to _create an empty file_ named "**ssh**" (without extension) into the **boot partition**.
-
-Now we'll have to mount the _boot_ partition. The problem is that the .img files are raw images of a whole disk. That means they start with a _bootloader_ and a _partition table_. We have to find out the **offset of the partition** in bytes and _mount it_ with the offset option of `mount`.
-```
-fdisk -l 2018-03-13-raspbian-stretch-lite.img
-```
-This will show us the **sector size** of the disk and the **start sector** of the _boot_ partition (the one with FAT filesystem).
-```
-Disk 2018-03-13-raspbian-stretch-lite.img: 1,7 GiB, 1858076672 bytes, 3629056 sectors
-Units: sectors of 1 * 512 = 512 bytes
-Sector size (logical/physical): 512 bytes / 512 bytes
-I/O size (minimum/optimal): 512 bytes / 512 bytes
-Disklabel type: dos
-Disk identifier: 0xa8fe70f4
-
-Device                                Boot Start     End Sectors  Size Id Type
-2018-03-13-raspbian-stretch-lite.img1       8192   93802   85611 41,8M  c W95 FAT32 (LBA)
-2018-03-13-raspbian-stretch-lite.img2      98304 3629055 3530752  1,7G 83 Linux
-```
-
-We can use these data to calculate the **offset in bytes** with this formula:
-> sector size in bytes * start sector offset = offset in bytes
-
-In my case:
-> 512 bytes of sector size * 8192 start sector = 4194304 bytes of offset
-
-Now that we have the **offset** we can **mount** our partition in a _temporary folder_:
-```
-mkdir tmp && sudo mount -o loop,offset=4194304 2018-03-13-raspbian-stretch-lite.img tmp
-```
-
-We create an empty file named "**boot**" inside the boot partition:
-```
-sudo touch tmp/ssh
-```
-
-Now we **umount** the _partition_ and **delete** the _temporary folder_:
-```
-sudo umount tmp
-```
-```
-rm -d tmp
-```
-
 ### Enable SSH Key-Based Authentication
 Create the keys in _keys_ folder:
 ```
