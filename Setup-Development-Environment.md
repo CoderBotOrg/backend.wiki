@@ -1,7 +1,4 @@
-In this tutorial you'll be guided step by step in the building and setup of _CoderBot_, from ground up to the fully working evironment, directly _from source_.
-
-It is composed in four "macro-steps": _Preparation of the Machine_, _Preparation of the Environment_, _Installation of the Core_ and _Configuration_.
-The first macro-step is composed in two mutually exclusive options: _Preparation of the Virtual Machine (qemu)_ and _Preparation of the Physical Machine (Raspberry Pi)_.
+In this tutorial you'll be guided step by step in the building and setup of _CoderBot_, from a raspbian image to the working environment.
 
 > **Note:** The _VM option_ has subpar performance and it's discouraged.
 
@@ -14,9 +11,9 @@ The first macro-step is composed in two mutually exclusive options: _Preparation
     + [Enable audio and camera](#enable-audio-and-camera)
     + [Umount partitions](#umount-partitions)
 - [Preparation of the Machine](#preparation-of-the-machine)
-  * [Preparation of the Virtual Machine (qemu)](#preparation-of-the-virtual-machine-qemu)
-  * [Preparation of the Physical Machine (Raspberry Pi)](#preparation-of-the-physical-machine-raspberry-pi)
-    + [Flash the SD card](#flash-the-sd-card)
+  * [Physical (Raspberry Pi)](#preparation-of-the-physical-machine-raspberry-pi)
+    + [Flash the SD card](#flash-the-sd-card) OR
+  * [Virtual Machine (qemu)](#preparation-of-the-virtual-machine-qemu)
 - [Preparation of the Environment](#preparation-of-the-environment)
   * [Enstablish a connection](#enstablish-a-connection)
     + [Update Raspbian and the Firmware](#update-raspbian-and-the-firmware)
