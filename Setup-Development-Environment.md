@@ -1,6 +1,6 @@
 In this tutorial you'll be guided step by step in the building and setup of _CoderBot_, from a raspbian image to the working environment.
 
-> **Note:** The _VM option_ has subpar performance and it's discouraged.
+> The _VM option_ has subpar performance and it's discouraged.
 
 ## Table of Contents
 - [Download and preparation for first boot](#download-and-preparation-for-first-boot)
@@ -12,8 +12,8 @@ In this tutorial you'll be guided step by step in the building and setup of _Cod
     + [Umount partitions](#umount-partitions)
 - [Preparation of the Machine](#preparation-of-the-machine)
   * [Physical (Raspberry Pi)](#preparation-of-the-physical-machine-raspberry-pi)
-    + [Flash the SD card](#flash-the-sd-card) OR
-  * [Virtual Machine (qemu)](#preparation-of-the-virtual-machine-qemu)
+    + [Flash the SD card](#flash-the-sd-card)
+  * OR [Virtual Machine (qemu)](#preparation-of-the-virtual-machine-qemu)
 - [Preparation of the Environment](#preparation-of-the-environment)
   * [Enstablish a connection](#enstablish-a-connection)
     + [Update Raspbian and the Firmware](#update-raspbian-and-the-firmware)
