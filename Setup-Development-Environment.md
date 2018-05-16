@@ -3,7 +3,7 @@ In this tutorial you'll be guided step by step in the building and setup of _Cod
 It is composed in four "macro-steps": _Preparation of the Machine_, _Preparation of the Environment_, _Installation of the Core_ and _Configuration_.
 The first macro-step is composed in two mutually exclusive options: _Preparation of the Virtual Machine (qemu)_ and _Preparation of the Physical Machine (Raspberry Pi)_.
 
-> **Note:** The _VM option_ is for _testing_ and _development_ purposes **only**.
+> **Note:** The _VM option_ has subpar performance and it's discouraged.
 
 ## Table of Contents
 - [Download and preparation for first boot](#download-and-preparation-for-first-boot)
