@@ -36,7 +36,7 @@ The first macro-step is composed in two mutually exclusive options: _Preparation
 Move to your _home folder_, _download_ and _unzip_ Raspbian's image:
 ```
 cd ~
-wget https://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2018-03-14/2018-03-13-raspbian-stretch-lite.zip
+wget http://director.downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2018-04-19/2018-04-18-raspbian-stretch-lite.zip
 unzip 2018-03-13-raspbian-stretch-lite.zip && rm 2018-03-13-raspbian-stretch-lite.zip
 ```
 
