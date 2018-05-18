@@ -23,4 +23,6 @@ cd coderbot
 python3 init.py
 ```
 
-Currently broken/disabled: pubsub (events, unknown pip3 package), CNN models (model.json not found?), google cloud speech recognition (api key missing).
+Currently broken/disabled: 
+- CNN models (model.json not found?)
+- google cloud speech recognition (api key missing).
