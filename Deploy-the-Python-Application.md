@@ -1,6 +1,12 @@
 Prerequisites:
 
 - portaudio19-dev (to compile pyaudio)
+- git
+- python3
+- python3-pip
+- python3-venv
+
+```apt install portaudio19-dev git python3-pip python3 python3-venv```
 
 ```
 mkdir cbenv
