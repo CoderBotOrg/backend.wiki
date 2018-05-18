@@ -22,8 +22,7 @@ In this tutorial you'll be guided step by step in the building and setup of _Cod
   * [PIGPIO (GPIO daemon)](#pigpio-gpio-daemon)
   * [Audio](#audio)
   * [Install Scratch for GPIO](#install-scratch-for-gpio)
-  * [Install Flask](#install-flask)
-- [References:](#references-)
+- [References](#references)
 
 
 # Download and preparation for first boot
@@ -320,6 +319,9 @@ sudo wget https://raw.githubusercontent.com/cymplecy/scratch_gpio/master/install
 ```
 
 ## You can now proceed to [Deploy the Python Application](https://github.com/CoderBotOrg/coderbot/wiki/Deploy-the-Python-Application).
+
+
+
 
 
 
