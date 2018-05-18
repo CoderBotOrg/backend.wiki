@@ -233,23 +233,28 @@ On *nix systems:
 ```
 scp pi@ipAddress:test.jpg ~
 ```
-On Windows:
-```
-pscp.exe username@remoteHost:test.jpg d:\
-```
 
 
-## ⚠️ in Debian Stretch's repo the `gpac` package is not present
+#### ⚠️ in Debian Stretch's repo the `gpac` package is not present
 * https://gpac.wp.imt.fr/2015/07/29/gpac-build-mp4box-only-all-platforms/
+
+## I2C
+
+
+```
+sudo echo "dtparam=i2c_arm=on" > /boot/config.txt
+sudo sed /etc/modprobe.d/raspi-blacklist.conf -i -e "s/^\(blacklist[[:space:]]*spi[-_]bcm2708\)/#\1/"
+sudo modprobe spi-bcm2708
+```
 
 ## PIGPIO (GPIO daemon)
 ```
-sudo apt-get install pigpio python-pigpio python3-pigpio
+sudo apt-get install pigpio
 ```
-
 
 To automate the daemon to start at boot time, run:
 ```
+sudo service pigpiod enable
 sudo systemctl enable pigpiod
 ```
 
@@ -263,7 +268,6 @@ Once the system is restarted we want to check if our changes has been applied, t
 ```
 sudo service pigpiod status
 ```
-
 
 ## Audio
 Execute:
@@ -296,22 +300,8 @@ options snd_bcm2835 index=1
 options snd slots=snd_usb_audio,snd_bcm2835
 ```
 
-The `python-pyaudio` and `espeak` packages are present only in **_sources_** repository which by default it's **_disabled_**. To **enable** it we'll have to do the following three steps:
 ```
-sudo nano /etc/apt/sources.list
-```
-Decomment this line and save:
-```
-deb-src http://raspbian.raspberrypi.org/raspbian/ stretch main contrib non-free rpi
-```
-Re-synchronize the package index files:
-```
-sudo apt-get update
-```
-
-Install `pyaudio` and `espeak` (text-to-speech):
-```
-sudo apt-get install python-pyaudio espeak
+apt install espeak
 ```
 
 Restart the system:
@@ -329,32 +319,20 @@ Download and execute the script:
 sudo wget https://raw.githubusercontent.com/cymplecy/scratch_gpio/master/install_scratchgpio4.sh -O isgh.sh && sudo bash isgh.sh
 ```
 
-## Install Flask
-Install `picamera`, `PIL`, `opencv`:
-```
-sudo apt-get install python-picamera python-pil python-opencv
-```
-Install pip:
-```
-sudo apt-get install python-pip
-```
-Install Flask:
-```
-sudo pip install Flask
-```
+## You can now proceed to [Deploy the Python Application](https://github.com/CoderBotOrg/coderbot/wiki/Deploy-the-Python-Application).
 
 
 
-# References:
-### Enable Audio and Camera
+#### References:
+##### Enable Audio and Camera
 * https://raspberrypi.stackexchange.com/questions/14229/how-can-i-enable-the-camera-without-using-raspi-config
 * https://www.raspberrypi.org/forums/viewtopic.php?t=65696&p=495332
 * https://github.com/asb/raspi-config/blob/master/raspi-config
-### Check if Camera works
+##### Check if Camera works
 * https://www.raspberrypi.org/documentation/configuration/camera.md
 * https://stackoverflow.com/questions/30553428/copying-files-from-server-to-local-computer-using-ssh
-### PIGPIO
+##### PIGPIO
 * http://gpiozero.readthedocs.io/en/stable/remote_gpio.html
 * http://abyz.me.uk/rpi/pigpio/download.html
-### Audio
+##### Audio
 * https://unix.stackexchange.com/questions/20504/the-difference-between-deb-versus-deb-src-in-sources-list
