@@ -1,6 +1,6 @@
 In this tutorial you'll be guided step by step in the building and setup of _CoderBot_, from a raspbian image to the working environment.
 
-> The _VM option_ has subpar performance and it's discouraged.
+> The _VM option_ has subpar performances and it's discouraged.
 
 ## Table of Contents
 - [Download and preparation for first boot](#download-and-preparation-for-first-boot)
@@ -32,8 +32,8 @@ In this tutorial you'll be guided step by step in the building and setup of _Cod
 Move to your _home folder_, _download_ and _unzip_ Raspbian's image:
 ```
 cd ~
-wget http://director.downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2018-04-19/2018-04-18-raspbian-stretch-lite.zip
-unzip 2018-03-13-raspbian-stretch-lite.zip && rm 2018-03-13-raspbian-stretch-lite.zip
+wget -O raspbian-stretch-lite.zip http://director.downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2018-04-19/2018-03-13-raspbian-stretch-lite.zip
+unzip raspbian-stretch-lite.zip && rm raspbian-stretch-lite.zip
 ```
 
 ## Preparation of the first boot
@@ -83,7 +83,7 @@ We create the wifi configuration file that will be copy-pasted in `/var/run/wpa_
 ```
 sudo nano boot/wpa_supplicant.conf
 ```
-Adding the folowing text, specifying the _SSID_ and the _password_ of your wifi network:
+Adding the following text, specifying the _SSID_ and the _password_ of your wifi network:
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
@@ -139,7 +139,7 @@ rm -d boot
 rm -d rootfs
 ```
 
-Now the Raspbian's `img` file is ready to be _flashed on an **SD** card_ or _booted on a virual machine_ like **qemu**.
+Now the Raspbian's `img` file is ready to be _flashed on an **SD** card_ or _booted on a virtual machine_ like **qemu**.
 
 
 # Preparation of the Machine
@@ -179,14 +179,14 @@ mmcblk0     179:0    0   7,4G  0 disk
 Now we can **flash** the `img` file on our **SD card**:
 > Be careful to copy-paste this command, be sure to write **your** device. In my case is `mmcblk0`, but your can be **different**!
 ```
-sudo dd bs=4M if=2018-04-18-raspbian-stretch-lite.img of=/dev/mmcblk0 onv=fsync
+sudo dd bs=4M if=2018-04-18-raspbian-stretch-lite.img of=/dev/mmcblk0 conv=fsync
 ```
 Once finished, unplug the SD card and insert it into the Raspberry Pi.
 
 
 # Preparation of the Environment
 
-## Enstablish a connection
+## Establish a connection
 **Power on** your _Raspberry Pi_, after _one_ or _**two minutes**_ it should be **connected** to your network.<br>
 We know that every Raspberry Pi's **MAC** address starts with `b8:27:eb`. knowing this information find its **IP address** in our network is trivial, and we can use `arp` or `arp-scanner` tools:
 > Between `arp` and `arp-scanner` the latter one is recommended because it performs an "active scan" (it simply sends ARP packets to the Ethernet broadcast address which is `ff:ff:ff:ff:ff:ff`) and waits hosts response. The `arp`'s tool instead displays the kernel's IPv4 network neighbour cache.
@@ -196,7 +196,7 @@ arp -a | grep b8:27:eb
 ```
 sudo arp-scan --localnet | grep b8:27:eb
 ```
-Found our Raspberry Pi's _IP addres_ we can now enstablish an **ssh** connection with it:
+Found our Raspberry Pi's _IP address_ we can now establish an **ssh** connection with it:
 ```
 ssh pi@ipAddress -p raspberry
 ```
@@ -221,7 +221,7 @@ With the raspy point the camera to some object and take a picture with the follo
 ```
 raspistill -v -o test.jpg
 ```
-Check if the file __test.jpg__ has been created typing the folowing command:
+Check if the file __test.jpg__ has been created typing the following command:
 ```
 ls
 ```
