@@ -206,11 +206,6 @@ Update Raspbian (it can take from few seconds to several minutes):
 ```
 sudo apt update && sudo apt upgrade
 ```
-
-Update the Firmware:
-```
-sudo apt-get install rpi-update && sudo rpi-update
-```
 Reboot:
 ```
 sudo reboot
@@ -253,7 +248,6 @@ sudo apt-get install pigpio
 
 To automate the daemon to start at boot time, run:
 ```
-sudo service pigpiod enable
 sudo systemctl enable pigpiod
 ```
 
