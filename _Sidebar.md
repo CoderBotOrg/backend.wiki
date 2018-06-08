@@ -6,3 +6,5 @@
 - #### [Deploy Python application](https://github.com/CoderBotOrg/coderbot/wiki/Deploy-the-Python-Application)
 
 ## Documentation
+
+- #### [API v2](https://github.com/CoderBotOrg/coderbot/wiki/API-v2)
