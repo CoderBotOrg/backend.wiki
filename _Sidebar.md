@@ -4,6 +4,7 @@
 
 - #### [Image and System preparation](https://github.com/CoderBotOrg/coderbot/wiki/Setup-Development-Environment)
 - #### [Deploy Python application](https://github.com/CoderBotOrg/coderbot/wiki/Deploy-the-Python-Application)
+- #### [Commands Cheatsheet](https://github.com/CoderBotOrg/coderbot/wiki/Commands-Cheatsheet)
 
 ## Documentation
 
