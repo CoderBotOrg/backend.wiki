@@ -21,7 +21,6 @@ In this tutorial you'll be guided step by step in the building and setup of _Cod
   * [⚠️ in Debian Stretch's repo the `gpac` package is not present](#%EF%B8%8F-in-debian-stretchs-repo-the-gpac-package-is-not-present)
   * [PIGPIO (GPIO daemon)](#pigpio-gpio-daemon)
   * [Audio](#audio)
-  * [Install Scratch for GPIO](#install-scratch-for-gpio)
 - [References](#references)
 
 
