@@ -306,12 +306,6 @@ And enter this command to **test** if **_audio_** and the **_text-to-speech_** w
 espeak -ven+f3 -k5 -s150 "I've just picked up a fault in the AE35 unit"
 ```
 
-## Install Scratch for GPIO
-Download and execute the script:
-```
-sudo wget https://raw.githubusercontent.com/cymplecy/scratch_gpio/master/install_scratchgpio4.sh -O isgh.sh && sudo bash isgh.sh
-```
-
 ## You can now proceed to [Deploy the Python Application](https://github.com/CoderBotOrg/coderbot/wiki/Deploy-the-Python-Application).
 
 
