@@ -6,6 +6,8 @@ In this tutorial you'll be guided step by step in the building and setup of _Cod
 - [Download and preparation for first boot](#download-and-preparation-for-first-boot)
   * [Download and unzip Raspbian](#download-and-unzip-raspbian)
   * [Preparation of the first boot](#preparation-of-the-first-boot)
+    + [Introduction](#introduction)
+    + [Mount partitions](#mount-partitions)
     + [Enable SSH](#enable-ssh)
     + [Enable and configure Wifi](#enable-and-configure-wifi)
     + [Enable audio and camera](#enable-audio-and-camera)
@@ -36,8 +38,10 @@ unzip raspbian-stretch-lite.zip && rm raspbian-stretch-lite.zip
 ```
 
 ## Preparation of the first boot
+### Introduction
 In order to **enable SSH, audio, raspicam permanently** and **automatically connect to your wifi network** from the _first boot_, we'll have to _create an empty file_ named "**ssh**" (without extension), create _two config files_ into the **boot partition** and modify _one config file_ into the **rootfs partition**.
 
+### Mount partitions
 Now we'll have to mount the _boot_ partition. The problem is that the .img files are raw images of a whole disk. That means they start with a _bootloader_ and a _partition table_. We have to find out the **offset of the partition** in bytes and _mount it_ with the offset option of `mount`.
 ```
 fdisk -l 2018-03-13-raspbian-stretch-lite.img
