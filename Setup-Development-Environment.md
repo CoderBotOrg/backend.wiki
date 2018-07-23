@@ -189,7 +189,7 @@ Once finished, unplug the SD card and insert it into the Raspberry Pi.
 
 # Preparation of the Environment
 
-## Establish a connection
+## Enstablish a connection
 **Power on** your _Raspberry Pi_, after _one_ or _**two minutes**_ it should be **connected** to your network.<br>
 We know that every Raspberry Pi's **MAC** address starts with `b8:27:eb`. knowing this information find its **IP address** in our network is trivial, and we can use `arp` or `arp-scanner` tools:
 > Between `arp` and `arp-scanner` the latter one is recommended because it performs an "active scan" (it simply sends ARP packets to the Ethernet broadcast address which is `ff:ff:ff:ff:ff:ff`) and waits hosts response. The `arp`'s tool instead displays the kernel's IPv4 network neighbour cache.
