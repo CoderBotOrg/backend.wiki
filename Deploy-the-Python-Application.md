@@ -13,7 +13,7 @@ sudo apt install portaudio19-dev git python3-pip python3 python3-venv libopenjp2
 ```
 
 ```
-git clone https://github.com/CoderBotOrg/coderbot.git --branch deployable
+git clone https://github.com/CoderBotOrg/coderbot.git
 cd coderbot
 python3 -m venv .
 source bin/activate
