@@ -12,9 +12,10 @@ git push origin --delete nomeBranch
 # Ricrea branch
 git branch -m 'nomeBranch'
 ```
+```
 # Durante il primo push, specificare il branch da cui tracciare da remoto
 git push --set-upstream origin nomeBranch
-
+```
 - Save the pi ip and ssh login informations in `.ssh/config` 
 ```
 Host pi
