@@ -1,5 +1,20 @@
 Some useful practices and commands used during development.
 
+- Dopo aver mergiato un branch, per continuare il lavoro su quel branch rimettendosi in pari con master:
+```
+# Assicurarsi di essere su master (o develop)
+git checkout master
+git pull
+# Cancella branch localmente
+git branch -D nomeBranch
+# Cancella in remoto
+git push origin --delete nomeBranch
+# Ricrea branch
+git branch -m 'nomeBranch'
+```
+# Durante il primo push, specificare il branch da cui tracciare da remoto
+git push --set-upstream origin nomeBranch
+
 - Save the pi ip and ssh login informations in `.ssh/config` 
 ```
 Host pi
