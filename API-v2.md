@@ -1,4 +1,4 @@
-OpenAPI 2.0 definition of Coderbot API v2
+OpenAPI 2.0 definition of CoderBot API v2
 =========================================
 **Version:** 0.2
 
