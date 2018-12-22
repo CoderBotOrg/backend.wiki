@@ -1,5 +1,5 @@
-- #### [Home](https://github.com/CoderBotOrg/coderbot/wiki)
-- #### [Releases](https://github.com/CoderBotOrg/coderbot/wiki/Releases)
+#### [Home](https://github.com/CoderBotOrg/coderbot/wiki)
+#### [Releases](https://github.com/CoderBotOrg/coderbot/wiki/Releases)
 
 ## Dev environment
 
