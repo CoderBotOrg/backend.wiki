@@ -4,3 +4,5 @@
 - [3-Alpha2](https://drive.google.com/file/d/1ziG5-URYeoo9A_MfXBXsHTh7Ppv-VG1C)
 
 ### Update packages
+
+- [3.0.0-alpha.1](https://drive.google.com/file/d/1Ghz5oWmdGkOFacMpA_QwDo6PEIHqyNt7/view?usp=sharing) - updates the public key
