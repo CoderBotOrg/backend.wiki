@@ -31,3 +31,5 @@ Host pi
    + commit/pull each change on a draft branch
 - Send a POST request passing a payload JSON `curl -d @payload.json -H "Content-Type: application/json" PAYLOAD/URL/SOME/POST`, or a JSON string `curl -d '{'a' : 1}' -H "Content-Type: application/json" PAYLOAD/URL/SOME/POST`
 
+
+'dd' something bugs out, 'sudo rm /dev/sdb' and reinsert the microsd and let the system recreate the file, then rerun dd
