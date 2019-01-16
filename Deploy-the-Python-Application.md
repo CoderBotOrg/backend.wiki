@@ -14,20 +14,29 @@ sudo apt install portaudio19-dev git python3-pip python3 python3-venv libopenjp2
 ```
 **Note** that an error in installing omxplayer may occour, ignore that. Furthermore, if you use Ubuntu, packages for libjasper1 may not be found, you can solve this problem with:
 
-`sudo add-apt-repository "deb http://security.ubuntu.com/ubuntu xenial-security main" `
+```
+sudo add-apt-repository "deb http://security.ubuntu.com/ubuntu xenial-security main"
+sudo apt update
+sudo apt install libjasper1 libjasper-dev
+```
 
-`sudo apt update`
-
-`sudo apt install libjasper1 libjasper-dev`
+Now, once you have the dependencies,
 
 ```
 git clone https://github.com/CoderBotOrg/coderbot.git
 cd coderbot
 python3 -m venv .
 source bin/activate
+pip3 install -r requirements_stub.txt
+# If you plan to run the backend on Stub mode, you don't need the following line
 pip3 install -r requirements.txt
-python3 init.py
+
 ```
+
+Run the backend with `python3 init.py` or `PYTHONPATH=./stub python3 init.py` for the Stub mode.
+
+
+
 **Note** that an error about PyAudio, similar to this
 ```
 Building wheels for collected packages: PyAudio
@@ -46,43 +55,3 @@ Building wheels for collected packages: PyAudio
 Failed to build PyAudio
 ```
 is completely normal. Installation will proceed using `Running setup.py install for PyAudio ... done`. As long as you can see "PyAudio" in the list of "Installing collected packages", everything is good.
-
-## Stub
-```
-sudo apt install portaudio19-dev git python3-pip python3 python3-venv libopenjp2-7-dev libtiff5 libatlas-base-dev libhdf5-dev libhdf5-serial-dev python-gobject libharfbuzz-bin libwebp6 libilmbase12 libgstreamer1.0-0 libavcodec-extra57 libavformat57 libopencv-dev libqtgui4 libqt4-test
-```
-
-```
-git clone https://github.com/CoderBotOrg/coderbot.git --branch rpi-stub
-cd coderbot
-python3 -m venv .
-source bin/activate
-pip3 install -r requirements.txt
-PYTHONPATH=./stub python3 init.py
-```
-**Note** error on pycairo when installing requirementes.txt, delete "pycairo==1.17.0" from requirements.txt
-```
-Failed to build pycairo
-Installing collected packages: pycairo
-  Running setup.py install for pycairo ... error
-    Complete output from command /home/bino/coderbot/bin/python3 -u -c "import setuptools, tokenize;__file__='/tmp/pip-build-q1ny_iy2/pycairo/setup.py';f=getattr(tokenize, 'open', open)(__file__);code=f.read().replace('\r\n', '\n');f.close();exec(compile(code, __file__, 'exec'))" install --record /tmp/pip-y9mjjns0-record/install-record.txt --single-version-externally-managed --compile --install-headers /home/bino/coderbot/include/site/python3.6/pycairo:
-    running install
-    running build
-    running build_py
-    creating build
-    creating build/lib.linux-x86_64-3.6
-    creating build/lib.linux-x86_64-3.6/cairo
-    copying cairo/__init__.py -> build/lib.linux-x86_64-3.6/cairo
-    copying cairo/__init__.pyi -> build/lib.linux-x86_64-3.6/cairo
-    copying cairo/py.typed -> build/lib.linux-x86_64-3.6/cairo
-    running build_ext
-    Package cairo was not found in the pkg-config search path.
-    Perhaps you should add the directory containing `cairo.pc'
-    to the PKG_CONFIG_PATH environment variable
-    No package 'cairo' found
-    Command '['pkg-config', '--print-errors', '--exists', 'cairo >= 1.13.1']' returned non-zero exit status 1.
-    
-    ----------------------------------------
-Command "/home/user/coderbot/bin/python3 -u -c "import setuptools, tokenize;__file__='/tmp/pip-build-q1ny_iy2/pycairo/setup.py';f=getattr(tokenize, 'open', open)(__file__);code=f.read().replace('\r\n', '\n');f.close();exec(compile(code, __file__, 'exec'))" install --record /tmp/pip-y9mjjns0-record/install-record.txt --single-version-externally-managed --compile --install-headers /home/user/coderbot/include/site/python3.6/pycairo" failed with error code 1 in /tmp/pip-build-q1ny_iy2/pycairo/
-```
-
