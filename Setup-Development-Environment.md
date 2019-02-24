@@ -237,6 +237,9 @@ scp pi@ipAddress:test.jpg ~
 
 ## I2C
 
+When you first boot the raspberry, run `raspi-config` and enable i2c.
+
+TODO: Check raspi-config source and allow enabling i2c headlessly.
 
 ```
 sudo echo "dtparam=i2c_arm=on" > /boot/config.txt
