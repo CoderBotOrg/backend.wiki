@@ -26,10 +26,10 @@ Altre risorse:
 
 
 - Python3
-https://docs.python.org/3/reference/
+  + https://docs.python.org/3/reference/
 
 - Flask
-http://flask.pocoo.org/docs/0.12/
+  + http://flask.pocoo.org/docs/0.12/
 
 - Vue.JS
-https://vuejs.org/v2/guide/
+  + https://vuejs.org/v2/guide/
