@@ -1,15 +1,29 @@
+### Generali
+
 - [Sito ufficiale](https://www.coderbot.org/it/index.html)
 - [Manuale e documentazione per l'utente **finale**](https://docs.coderbot.org/)
+- Socials: [Instagram](https://www.instagram.com/coderbotorg/), [Facebook](https://it-it.facebook.com/coderbot/)
 - [Immagini microSD](https://repo.coderbot.org/) del software completo
 - Repository del codice:
   + [Backend](https://github.com/CoderBotOrg/backend)
   + [Frontend](https://github.com/CoderBotOrg/vue-app)
   + [Update/Reset system](https://github.com/CoderBotOrg/update-reset)
   + [Sistema Base](https://github.com/CoderBotOrg/system-install)
+- Stage completati:
+  + Aggiornamento e Ripristino delle funzionalità di sistema
+  + Traduzione bidirezionale Blockly <-> Python
+  + Esecuzione Passo Passo
+  + Persistenza
+  + Realtà Aumentata
 
----
+### Documentazione per lo sviluppo
 
-Altre risorse:
+1. [Preparazione del sistema base](https://github.com/CoderBotOrg/backend/wiki/Setup-Development-Environment), partendo da Raspbian vanilla
+  > Questa fase **non** è necessaria, scaricare una delle immagini pronte e passare alla fase 2
+2. [Deploy del Backend](https://github.com/CoderBotOrg/backend/wiki/Deploy-the-Python-Application) ([documentazione API](https://github.com/CoderBotOrg/backend/wiki/API-v2))
+3. [Deploy del Frontend](https://github.com/CoderBotOrg/backend/wiki/Deploy-Frontend)
+
+### Altro
 
 - [Comandi e pratiche per lo sviluppo](https://github.com/CoderBotOrg/backend/wiki/Commands-Cheatsheet)
 - Boilerplate esempio (vue+sass+webpack)
