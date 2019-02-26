@@ -1,6 +1,6 @@
 # CoderBot Wiki
 
-Welcome to the development wiki of the [CoderBot](https://www.coderbot.org) project. Here you can find all the documentation to build the image from scratch and hack on each feature/part of the software.
+
 
 ## Get Started
 
