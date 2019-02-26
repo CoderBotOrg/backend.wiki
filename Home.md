@@ -18,8 +18,8 @@
 
 ### Documentazione per lo sviluppo
 
-1. [Preparazione del sistema base](https://github.com/CoderBotOrg/backend/wiki/Setup-Development-Environment), partendo da Raspbian vanilla
-  > Questa fase **non** è necessaria, scaricare una delle immagini pronte e passare alla fase 2
+
+1. [Scaricare un'immmagine](https://github.com/CoderBotOrg/backend/wiki/Quickstart) di CoderBot e flasharla su SD, oppure seguire la [Preparazione del sistema base](https://github.com/CoderBotOrg/backend/wiki/Setup-Development-Environment), partendo da Raspbian vanilla
 2. [Deploy del Backend](https://github.com/CoderBotOrg/backend/wiki/Deploy-the-Python-Application) ([documentazione API](https://github.com/CoderBotOrg/backend/wiki/API-v2))
 3. [Deploy del Frontend](https://github.com/CoderBotOrg/backend/wiki/Deploy-Frontend)
 
