@@ -25,7 +25,7 @@ lsblk
 # Flask the image
 sudo dd bs=4M if=IMAGE_NAME.img of=/dev/DEVICE_NAME conv=fsync status=progress
 ```
-or follow [Base system preparation](https://github.com/CoderBotOrg/backend/wiki/Setup-Development-Environment), starting fromRaspbian vanilla
+or follow [Base system preparation](https://github.com/CoderBotOrg/backend/wiki/Setup-Development-Environment), starting from Raspbian Stretch vanilla
 
 2. [Backend deployment](https://github.com/CoderBotOrg/backend/wiki/Deploy-the-Python-Application) ([API documentation](https://github.com/CoderBotOrg/backend/wiki/API-v2))
 
