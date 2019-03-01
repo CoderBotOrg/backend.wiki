@@ -1,7 +1,7 @@
 
 ### Index
-1. [Resetting via hardware](#Resetting)
-2. Resetting via software (front-end)
+1. [Resetting via hardware](#1-resetting-via-hardware)
+2. [Resetting via software (front-end)](#2-resetting-via-software)
 
 ## Reset
 The CoderBot can now be reset with a button via hardware and via front-end via software.
