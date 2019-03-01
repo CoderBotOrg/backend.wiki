@@ -1,4 +1,15 @@
-Prerequisites:
+## Prerequisites
+
+This process was tested on OS X, Ubuntu, Debian and Raspbian.
+
+### Pywheels
+
+If you're deploying on a Raspberry, your pip installation must have access to the *pywheels* repository.
+If you are on Raspbian Stretch you already have it enabled. If you are on Jessie, or on Stretch upgraded from Jessie, you need to enable this manually, following the instructions [here](https://www.piwheels.org/).
+
+Anyway, we reccomend starting with a clean Raspbian Stretch image.
+
+### System Packages
 
 - portaudio19-dev (to compile pyaudio)
 - git
@@ -9,12 +20,12 @@ Prerequisites:
 - libhdf5-dev (cv2)
 
 
-```
+```bash
 sudo apt install portaudio19-dev git python3-pip python3 python3-venv libopenjp2-7-dev libtiff5 libatlas-base-dev libhdf5-dev libhdf5-serial-dev python-gobject libharfbuzz-bin libwebp6 libjasper1 libilmbase12 libgstreamer1.0-0 libavcodec-extra57 libavformat57 libopencv-dev libqtgui4 libqt4-test omxplayer libhdf5-dev
 ```
 >**Note** that an error in installing omxplayer may occour, ignore that. Furthermore, if you use Ubuntu, packages >for libjasper1 may not be found, you can solve this problem with:
 
-```
+```bash
 sudo add-apt-repository "deb http://security.ubuntu.com/ubuntu xenial-security main"
 sudo apt update
 sudo apt install libjasper1 libjasper-dev
@@ -22,7 +33,7 @@ sudo apt install libjasper1 libjasper-dev
 
 Now, once you have the dependencies,
 
-```
+```bash
 git clone https://github.com/CoderBotOrg/coderbot.git
 cd coderbot
 python3 -m venv .
@@ -33,9 +44,12 @@ pip3 install -r requirements.txt
 
 ```
 
+MAKE SURE that every package installation succedeed. pip stops at the first failure so an error compromise everything. If you have problems with ANY of the raspberry-specific python3 packages (piamera, tensorflow, tensorboard, pigpio, pyaudio) you can find ready builds [here](https://github.com/CoderBotOrg/backend/releases).
+
 Now, run the backend with 
 ```python3 init.py```
- or 
+
+or 
 ```
 PYTHONPATH=stub:test python3 init.py
 ```
