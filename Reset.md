@@ -1,8 +1,9 @@
 
-
+### Index
+1. [Resetting via hardware](#Resetting)
+2. Resetting via software (front-end)
 
 ### Reset
-
 The CoderBot can now be reset with a button via hardware and via front-end via software.
 \
 That could come in handy if the CoderBot system encounters any problem i nbooting  or  anything  else  where  an  hard  reset  is  necessary  to  restore  it  to  a working state.
@@ -21,9 +22,6 @@ If no reset has ever been performed, no log file will be there. That’s solved 
 The repo i’ve been working on is [system-install](https://github.com/CoderBotOrg/system-install) because the reset service must be available as part of the CoderBot system since the beginning.
 
 > Since the reboot can be performed by placing a flaga file inside /boot, in case the Coderbot system cannot be booted, the flag file could be copied inside the boot partiton accessible by connecting the sd to a computer.
-
-
-
 
 
 #### 2. Resetting via Software
@@ -54,8 +52,7 @@ If the answer is yes the _`restore`_ callback function is called and an hard res
 
 The system automatically __reboots__ itself when a reset request is sent. That’s why i didn’t implement the error response if a reset is already running. Simply because you won’t be able to access the buttons since all the interface will be hide waiting for CoderBot to go back online.
 
-### Reset
-
+#### Menu
 - [Home](https://github.com/CoderBotOrg/backend/wiki)
 - [Official website](https://www.coderbot.org)
 - [Manual and documentation for the **final** user](https://docs.coderbot.org/)
