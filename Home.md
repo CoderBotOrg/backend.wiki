@@ -10,35 +10,34 @@
   + [Update/Reset system](https://github.com/CoderBotOrg/update-reset)
   + [Sistema Base](https://github.com/CoderBotOrg/system-install)
 - Completeted stages/theses:
-  + Aggiornamento e Ripristino delle funzionalità di sistema
-  + Traduzione bidirezionale Blockly <-> Python
-  + Esecuzione Passo Passo
-  + Persistenza
-  + Realtà Aumentata
+  + Update and reset of system functionalities
+  + Bidirectional translation Blockly <-> Python
+  + Step by step execution
+  + Persistency
+  + Augmented reality
 
 ### Development 
 
-
-1. [Scaricare un'immmagine](https://github.com/CoderBotOrg/backend/wiki/Quickstart) di CoderBot e flasharla su SD:
+1. [Download the CoderBot image](https://github.com/CoderBotOrg/backend/wiki/Quickstart) and flash it on an SD:
 ```bash
 # Find the micro sd reader device name
 lsblk
 # Flask the image
 sudo dd bs=4M if=IMAGE_NAME.img of=/dev/DEVICE_NAME conv=fsync status=progress
 ```
-oppure seguire la [Preparazione del sistema base](https://github.com/CoderBotOrg/backend/wiki/Setup-Development-Environment), partendo da Raspbian vanilla
+or follow [Base system preparation](https://github.com/CoderBotOrg/backend/wiki/Setup-Development-Environment), starting fromRaspbian vanilla
 
-2. [Deploy del Backend](https://github.com/CoderBotOrg/backend/wiki/Deploy-the-Python-Application) ([documentazione API](https://github.com/CoderBotOrg/backend/wiki/API-v2))
+2. [Backend deployment](https://github.com/CoderBotOrg/backend/wiki/Deploy-the-Python-Application) ([API documentation](https://github.com/CoderBotOrg/backend/wiki/API-v2))
 
-3. [Deploy del Frontend](https://github.com/CoderBotOrg/backend/wiki/Deploy-Frontend)
+3. [Frontend deployment](https://github.com/CoderBotOrg/backend/wiki/Deploy-Frontend)
 
-Oppure, utilizzare il container Docker: https://hub.docker.com/r/coderbot/coderbot
-### Altro
+Or use the Docker container: https://hub.docker.com/r/coderbot/coderbot
+### Other
 
-- [Comandi e pratiche per lo sviluppo](https://github.com/CoderBotOrg/backend/wiki/Commands-Cheatsheet)
-- Boilerplate esempio (vue+sass+webpack)
+- [Commands and good practices for development](https://github.com/CoderBotOrg/backend/wiki/Commands-Cheatsheet)
+- Boilerplate example (vue+sass+webpack)
   + https://github.com/CoderBotOrg/vue-base1
-- App di esempio (vue + flask)
+- App example (vue + flask)
   + https://github.com/avivace/fuse
 - Git
   + https://en.wikipedia.org/wiki/Git
