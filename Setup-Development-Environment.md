@@ -77,7 +77,7 @@ mkdir rootfs && sudo mount -o loop,offset=50331648 2018-03-13-raspbian-stretch-l
 ```
 
 ### Enable SSH
-We create an empty file named "**boot**" inside the boot partition:
+We create an empty file named "**ssh**" inside the boot partition:
 ```
 sudo touch boot/ssh
 ```
